@@ -1,0 +1,104 @@
+{
+  "updated": "2026-12-04",
+  "endpoints": [
+    {
+      "id": "solana-mainnet",
+      "name": "Solana public mainnet",
+      "provider": "Solana Foundation",
+      "network": "mainnet",
+      "http": "https://api.mainnet.solana.com",
+      "ws": "wss://api.mainnet.solana.com",
+      "auth": null,
+      "docs": "https://solana.com/docs/references/clusters",
+      "notes": "Official public endpoint. Rate-limited, not for production."
+    },
+    {
+      "id": "solana-mainnet-beta",
+      "name": "Solana public mainnet (mainnet-beta name)",
+      "provider": "Solana Foundation",
+      "network": "mainnet",
+      "http": "https://api.mainnet-beta.solana.com",
+      "ws": "wss://api.mainnet-beta.solana.com",
+      "auth": null,
+      "docs": "https://solana.com/docs/references/clusters",
+      "notes": "The older hostname. Still answers."
+    },
+    {
+      "id": "publicnode",
+      "name": "PublicNode",
+      "provider": "Allnodes",
+      "network": "mainnet",
+      "http": "https://solana-rpc.publicnode.com",
+      "ws": "wss://solana-rpc.publicnode.com",
+      "auth": null,
+      "docs": "https://solana-rpc.publicnode.com",
+      "notes": "Free, no key. Blocks getProgramAccounts and getTokenLargestAccounts."
+    },
+    {
+      "id": "tatum",
+      "name": "Tatum public gateway",
+      "provider": "Tatum",
+      "network": "mainnet",
+      "http": "https://solana-mainnet.gateway.tatum.io",
+      "ws": null,
+      "auth": null,
+      "docs": "https://tatum.io",
+      "notes": "Free without a key, but limited to 5 requests per minute. getProgramAccounts is paid-only."
+    },
+    {
+      "id": "leorpc",
+      "name": "LeoRPC free",
+      "provider": "LeoRPC",
+      "network": "mainnet",
+      "http": "https://solana.leorpc.com/?api_key=FREE",
+      "ws": null,
+      "auth": null,
+      "docs": "https://leorpc.com",
+      "notes": "Shared free key in the URL. Higher latency; history and index methods returned errors in our run."
+    },
+    {
+      "id": "nolimitnodes",
+      "name": "NoLimitNodes",
+      "provider": "NoLimitNodes",
+      "network": "mainnet",
+      "http": "https://rpc.mainnet.solana.nolimitnodes.com",
+      "ws": "wss://ws.mainnet.solana.nolimitnodes.com",
+      "auth": {"type": "header", "name": "x-api-key", "env": "NLN_API_KEY"},
+      "docs": "https://nolimitnodes.com/docs/quickstarts/rpc",
+      "notes": "Private endpoint. API key in the x-api-key header. 5-day free Pro trial at app.nolimitnodes.com/register."
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "provider": "Helius",
+      "network": "mainnet",
+      "http": "https://mainnet.helius-rpc.com/",
+      "ws": "wss://mainnet.helius-rpc.com/",
+      "auth": {"type": "query", "name": "api-key", "env": "HELIUS_API_KEY"},
+      "docs": "https://www.helius.dev/docs",
+      "notes": "Private endpoint. API key in the URL."
+    },
+    {
+      "id": "solana-devnet",
+      "name": "Solana public devnet",
+      "provider": "Solana Foundation",
+      "network": "devnet",
+      "http": "https://api.devnet.solana.com",
+      "ws": "wss://api.devnet.solana.com",
+      "auth": null,
+      "docs": "https://solana.com/docs/references/clusters",
+      "notes": "Free test SOL from faucet.solana.com."
+    },
+    {
+      "id": "solana-testnet",
+      "name": "Solana public testnet",
+      "provider": "Solana Foundation",
+      "network": "testnet",
+      "http": "https://api.testnet.solana.com",
+      "ws": "wss://api.testnet.solana.com",
+      "auth": null,
+      "docs": "https://solana.com/docs/references/clusters",
+      "notes": "For validator and stress testing. May be reset."
+    }
+  ]
+}
