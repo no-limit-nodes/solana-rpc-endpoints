@@ -86,6 +86,7 @@ Free endpoints are shared by everyone and blocked or throttled without notice. S
 |---|---|---|---|
 | **NoLimitNodes** | `https://rpc.mainnet.solana.nolimitnodes.com` | `wss://ws.mainnet.solana.nolimitnodes.com` | `x-api-key` header, `NLN_API_KEY` |
 | Helius | `https://mainnet.helius-rpc.com/` | `wss://mainnet.helius-rpc.com/` | `?api-key=` in the URL, `HELIUS_API_KEY` |
+| Holosol SuperRPC | `https://holosol.xyz/rpc` | `wss://rpc.holosol.xyz/ws` | `x-holosol-session` header, `HOLOSOL_SESSION` (zero-signup `/x402/claim`) |
 
 NoLimitNodes serves the full Solana RPC API, including `getProgramAccounts` and `getTokenLargestAccounts`, plus WebSockets and Yellowstone gRPC streams. [Register for a 5-day free Pro trial](https://app.nolimitnodes.com/register), no credit card needed. For any other provider, pass its URL with `--url`.
 

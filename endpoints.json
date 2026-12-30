@@ -63,7 +63,11 @@
       "network": "mainnet",
       "http": "https://rpc.mainnet.solana.nolimitnodes.com",
       "ws": "wss://ws.mainnet.solana.nolimitnodes.com",
-      "auth": {"type": "header", "name": "x-api-key", "env": "NLN_API_KEY"},
+      "auth": {
+        "type": "header",
+        "name": "x-api-key",
+        "env": "NLN_API_KEY"
+      },
       "docs": "https://nolimitnodes.com/docs/quickstarts/rpc",
       "notes": "Private endpoint. API key in the x-api-key header. 5-day free Pro trial at app.nolimitnodes.com/register."
     },
@@ -74,9 +78,28 @@
       "network": "mainnet",
       "http": "https://mainnet.helius-rpc.com/",
       "ws": "wss://mainnet.helius-rpc.com/",
-      "auth": {"type": "query", "name": "api-key", "env": "HELIUS_API_KEY"},
+      "auth": {
+        "type": "query",
+        "name": "api-key",
+        "env": "HELIUS_API_KEY"
+      },
       "docs": "https://www.helius.dev/docs",
       "notes": "Private endpoint. API key in the URL."
+    },
+    {
+      "id": "holosol",
+      "name": "Holosol SuperRPC",
+      "provider": "Holosol",
+      "network": "mainnet",
+      "http": "https://holosol.xyz/rpc",
+      "ws": "wss://rpc.holosol.xyz/ws",
+      "auth": {
+        "type": "header",
+        "name": "x-holosol-session",
+        "env": "HOLOSOL_SESSION"
+      },
+      "docs": "https://holosol.xyz/llms.txt",
+      "notes": "Zero-signup x402 v2 sovereign Agave endpoint (auto-chunked 10k getMultipleAccounts). Claim a plain session token via POST https://holosol.xyz/x402/claim or test 5 free reads/10m with X-Holosol-Trial: 1."
     },
     {
       "id": "solana-devnet",
