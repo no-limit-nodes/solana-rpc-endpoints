@@ -91,10 +91,10 @@
                           "name":  "FraFast RPC",
                           "provider":  "FraFast",
                           "network":  "mainnet",
-                          "http":  "http://84.32.223.78:8899",
+                          "http":  "https://84-32-223-78.sslip.io",
                           "ws":  null,
                           "auth":  null,
-                          "docs":  "http://84.32.223.78:8899",
+                          "docs":  "https://84-32-223-78.sslip.io",
                           "notes":  "Free community endpoint, no key. Frankfurt-hosted, low latency for EU."
                       },
                       {
